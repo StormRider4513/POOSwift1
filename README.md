@@ -1,3 +1,5 @@
+## Projeto final do Curso de Programação Orientada a Objetos com Swift
+* Curso da Open Academy Mackenzie
 # Diagrama de Classes do Projeto
 
 * Usando direction LR foi o jeito que achei que ficou mais organizado
